@@ -1,0 +1,9 @@
+Flask
+Flask-SQLAlchemy
+flask-marshmallow
+Flask-Cors
+marshmallow-sqlalchemy
+PyMySQL
+pandas
+scikit-learn
+joblib
